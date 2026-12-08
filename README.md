@@ -28,6 +28,12 @@ python scripts/publish_confluence.py --dry-run
 
 `.env`에는 실제 인증정보를 입력하지만 Git에 커밋하지 않습니다. `.env.example`만 형식 안내용으로 관리합니다.
 
+## GitHub Actions 수동 실행
+
+현재 Confluence 게시 Workflow는 자동 실행되지 않으며 GitHub Actions 화면에서 수동 실행할 때만 동작합니다.
+
+`Settings → Environments → production`에 Secrets를 등록한 경우에만 사용할 수 있습니다.
+
 ## GitHub Actions Secrets
 
 - `CONFLUENCE_BASE_URL`: 예: `https://your-company.atlassian.net`

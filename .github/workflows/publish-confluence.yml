@@ -1,12 +1,6 @@
 name: Publish approved docs to Confluence
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - "docs/**/*.md"
-      - "scripts/publish_confluence.py"
-      - "requirements.txt"
   workflow_dispatch:
 
 permissions:
@@ -15,6 +9,8 @@ permissions:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    environment:
+      name: production
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
