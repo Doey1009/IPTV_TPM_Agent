@@ -21,8 +21,12 @@ IPTV 앱 TPM 업무를 표준화하고, GitHub를 원본 저장소로 사용해 
 
 ```powershell
 python -m pip install -r requirements.txt
+Copy-Item .env.example .env
+# .env에 Confluence 값을 입력한 뒤
 python scripts/publish_confluence.py --dry-run
 ```
+
+`.env`에는 실제 인증정보를 입력하지만 Git에 커밋하지 않습니다. `.env.example`만 형식 안내용으로 관리합니다.
 
 ## GitHub Actions Secrets
 

@@ -14,6 +14,9 @@ from pathlib import Path
 import frontmatter
 import markdown
 import requests
+from dotenv import load_dotenv
+
+load_dotenv()
 
 
 def required(name: str) -> str:
